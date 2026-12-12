@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Region,Quantity,Unit_Price,Sales,Cost,Profit,Payment_Method,Segment
+ORD0001,2025-02-01,CUST042,Laptop,Electronics,North,4,54462.13,217848.52,179956.71,37891.81,UPI,At Risk
+ORD0002,2025-07-07,CUST008,Notebook,Stationery,West,5,125.01,625.05,505.45,119.6,Debit Card,Loyal Customers
+ORD0003,2025-05-27,CUST050,Notebook,Stationery,East,2,128.19,256.38,198.57,57.81,Debit Card,Champions
+ORD0004,2025-11-10,CUST050,Desk,Furniture,South,2,12104.8,24209.6,15380.75,8828.85,Cash,Champions
+ORD0005,2025-06-12,CUST054,Smartphone,Electronics,East,4,21487.93,85951.72,73314.03,12637.69,Cash,Loyal Customers
+ORD0006,2025-07-19,CUST010,Backpack,Accessories,East,1,1790.42,1790.42,1128.88,661.54,Cash,Loyal Customers
+ORD0007,2025-11-27,CUST023,Monitor,Electronics,North,4,15047.22,60188.88,42023.76,18165.12,Debit Card,Champions
+ORD0008,2025-05-01,CUST014,Backpack,Accessories,East,1,1693.42,1693.42,1243.26,450.16,Cash,Others
+ORD0009,2025-02-05,CUST019,Monitor,Electronics,West,3,14745.2,44235.6,34860.47,9375.13,Net Banking,At Risk
+ORD0010,2025-03-29,CUST041,Desk,Furniture,East,5,11783.96,58919.8,40607.45,18312.35,UPI,Others
+ORD0011,2025-10-12,CUST040,Water Bottle,Accessories,South,1,414.53,414.53,335.3,79.23,Cash,Recent Customers
+ORD0012,2025-01-14,CUST009,Headphones,Electronics,North,4,2483.57,9934.28,7515.26,2419.02,UPI,Champions
+ORD0013,2025-01-29,CUST046,Desk,Furniture,East,4,11944.5,47778.0,36103.76,11674.24,Cash,Loyal Customers
+ORD0014,2025-08-09,CUST002,Notebook,Stationery,South,3,121.14,363.42,251.83,111.59,Debit Card,Recent Customers
+ORD0015,2025-01-13,CUST015,Monitor,Electronics,West,2,13795.1,27590.2,22756.86,4833.34,UPI,At Risk
+ORD0016,2025-02-16,CUST034,Water Bottle,Accessories,East,2,435.14,870.28,677.83,192.45,Cash,At Risk
+ORD0017,2025-04-28,CUST011,Monitor,Electronics,South,4,13790.31,55161.24,44976.54,10184.7,UPI,At Risk
+ORD0018,2025-09-19,CUST010,Smartphone,Electronics,West,1,22782.7,22782.7,16650.75,6131.95,Debit Card,Loyal Customers
+ORD0019,2025-03-02,CUST023,Monitor,Electronics,North,1,14439.76,14439.76,10498.82,3940.94,Credit Card,Champions
+ORD0020,2025-05-06,CUST008,Pen Pack,Stationery,South,4,78.23,312.92,200.59,112.33,Net Banking,Loyal Customers
+ORD0021,2025-10-06,CUST059,Office Chair,Furniture,South,5,7739.65,38698.25,26462.2,12236.05,Cash,Loyal Customers
+ORD0022,2025-01-29,CUST006,Headphones,Electronics,South,4,2479.74,9918.96,6797.84,3121.12,Net Banking,Loyal Customers
+ORD0023,2025-10-23,CUST035,Smartphone,Electronics,East,3,20952.32,62856.96,43586.88,19270.08,UPI,Champions
+ORD0024,2025-08-31,CUST026,Desk,Furniture,South,5,12496.36,62481.8,49527.52,12954.28,Cash,Others
+ORD0025,2025-10-04,CUST025,Smartphone,Electronics,West,3,22527.46,67582.38,43270.74,24311.64,UPI,Others
+ORD0026,2025-09-05,CUST007,Smartphone,Electronics,North,3,21401.11,64203.33,42033.01,22170.32,Debit Card,Loyal Customers
+ORD0027,2025-06-13,CUST021,Backpack,Accessories,East,1,1922.43,1922.43,1460.0,462.43,Debit Card,Others
+ORD0028,2025-06-20,CUST047,Headphones,Electronics,North,1,2683.42,2683.42,1974.33,709.09,UPI,At Risk
+ORD0029,2025-02-28,CUST035,Headphones,Electronics,East,3,2496.28,7488.84,6328.66,1160.18,Debit Card,Champions
+ORD0030,2025-11-07,CUST027,Water Bottle,Accessories,South,2,437.87,875.74,652.39,223.35,UPI,Recent Customers
+ORD0031,2025-04-21,CUST034,Office Chair,Furniture,South,5,7975.39,39876.95,26065.96,13810.99,UPI,At Risk
+ORD0032,2025-09-24,CUST044,Pen Pack,Stationery,West,4,77.2,308.8,240.33,68.47,Cash,Others
+ORD0033,2025-03-28,CUST003,Office Chair,Furniture,North,1,7999.21,7999.21,5401.48,2597.73,Debit Card,Others
+ORD0034,2025-12-18,CUST020,Notebook,Stationery,North,2,126.33,252.66,205.66,47.0,Net Banking,Recent Customers
+ORD0035,2025-12-28,CUST057,Pen Pack,Stationery,North,2,80.19,160.38,109.29,51.09,UPI,Recent Customers
+ORD0036,2025-02-25,CUST054,Notebook,Stationery,North,1,118.75,118.75,101.91,16.84,Cash,Loyal Customers
+ORD0037,2025-06-21,CUST019,Water Bottle,Accessories,North,5,478.33,2391.65,1780.65,611.0,Cash,At Risk
+ORD0038,2025-09-26,CUST045,Office Chair,Furniture,South,4,7348.39,29393.56,18890.42,10503.14,Credit Card,Loyal Customers
+ORD0039,2025-01-25,CUST050,Laptop,Electronics,West,5,52720.54,263602.7,171199.91,92402.79,UPI,Champions
+ORD0040,2025-01-17,CUST012,Backpack,Accessories,South,1,1828.62,1828.62,1517.56,311.06,Credit Card,Champions
+ORD0041,2025-06-08,CUST009,Monitor,Electronics,West,4,15056.89,60227.56,44579.11,15648.45,UPI,Champions
+ORD0042,2025-12-20,CUST008,Smartphone,Electronics,South,2,20704.01,41408.02,32407.49,9000.53,Debit Card,Loyal Customers
+ORD0043,2025-11-12,CUST049,Monitor,Electronics,North,4,14181.7,56726.8,37890.45,18836.35,Cash,Recent Customers
+ORD0044,2025-07-27,CUST056,Laptop,Electronics,North,4,51753.31,207013.24,134496.69,72516.55,Credit Card,At Risk
+ORD0045,2025-04-25,CUST058,Monitor,Electronics,East,2,13974.43,27948.86,21774.6,6174.26,Credit Card,At Risk
+ORD0046,2025-02-24,CUST039,Monitor,Electronics,West,5,12935.69,64678.45,48718.88,15959.57,UPI,Champions
+ORD0047,2025-03-02,CUST036,Backpack,Accessories,North,1,1776.7,1776.7,1513.56,263.14,Net Banking,Champions
+ORD0048,2025-11-06,CUST002,Backpack,Accessories,East,5,1790.61,8953.05,7237.14,1715.91,UPI,Recent Customers
+ORD0049,2025-05-02,CUST032,Headphones,Electronics,West,5,2618.73,13093.65,8849.13,4244.52,Cash,Loyal Customers
+ORD0050,2025-02-13,CUST023,Monitor,Electronics,West,5,14230.96,71154.8,51161.52,19993.28,Debit Card,Champions
+ORD0051,2025-07-13,CUST015,Smartphone,Electronics,South,4,23293.57,93174.28,67918.02,25256.26,Credit Card,At Risk
+ORD0052,2025-11-18,CUST004,Monitor,Electronics,South,4,14709.11,58836.44,37965.2,20871.24,Debit Card,Champions
+ORD0053,2025-12-04,CUST009,Office Chair,Furniture,West,1,7889.6,7889.6,5479.17,2410.43,Net Banking,Champions
+ORD0054,2025-06-16,CUST007,Notebook,Stationery,East,1,115.87,115.87,76.11,39.76,UPI,Loyal Customers
+ORD0055,2025-06-06,CUST036,Backpack,Accessories,East,1,1706.3,1706.3,1079.77,626.53,Cash,Champions
+ORD0056,2025-09-26,CUST053,Water Bottle,Accessories,West,2,436.9,873.8,647.56,226.24,Net Banking,Others
+ORD0057,2025-03-25,CUST015,Notebook,Stationery,East,1,113.88,113.88,77.08,36.8,Debit Card,At Risk
+ORD0058,2025-12-04,CUST032,Monitor,Electronics,West,3,12990.33,38970.99,27656.44,11314.55,UPI,Loyal Customers
+ORD0059,2025-09-09,CUST006,Laptop,Electronics,West,5,51057.26,255286.3,214941.38,40344.92,Net Banking,Loyal Customers
+ORD0060,2025-07-31,CUST047,Water Bottle,Accessories,East,5,484.53,2422.65,1968.37,454.28,Cash,At Risk
+ORD0061,2025-04-28,CUST031,Pen Pack,Stationery,West,4,75.32,301.28,225.56,75.72,Net Banking,Recent Customers
+ORD0062,2025-04-02,CUST016,Water Bottle,Accessories,North,3,441.73,1325.19,1025.03,300.16,UPI,Others
+ORD0063,2025-05-04,CUST023,Desk,Furniture,East,3,11840.43,35521.29,24005.88,11515.41,Credit Card,Champions
+ORD0064,2025-03-27,CUST018,Backpack,Accessories,West,2,1765.29,3530.58,2770.02,760.56,Net Banking,Others
+ORD0065,2025-06-18,CUST033,Pen Pack,Stationery,West,5,79.76,398.8,278.68,120.12,Net Banking,Others
+ORD0066,2025-10-07,CUST038,Desk,Furniture,North,4,12584.43,50337.72,37645.23,12692.49,Credit Card,Recent Customers
+ORD0067,2025-07-03,CUST052,Smartphone,Electronics,West,4,20952.46,83809.84,65937.52,17872.32,UPI,At Risk
+ORD0068,2025-07-31,CUST006,Monitor,Electronics,East,4,13093.01,52372.04,41592.39,10779.65,Net Banking,Loyal Customers
+ORD0069,2025-05-29,CUST036,Backpack,Accessories,South,1,1932.16,1932.16,1569.32,362.84,Cash,Champions
+ORD0070,2025-09-21,CUST036,Monitor,Electronics,North,4,14999.1,59996.4,40846.27,19150.13,UPI,Champions
+ORD0071,2025-01-03,CUST035,Notebook,Stationery,South,4,113.69,454.76,343.61,111.15,Debit Card,Champions
+ORD0072,2025-07-08,CUST030,Pen Pack,Stationery,North,3,83.38,250.14,203.07,47.07,Debit Card,At Risk
+ORD0073,2025-09-21,CUST006,Smartphone,Electronics,South,5,20661.46,103307.3,66953.96,36353.34,Cash,Loyal Customers
+ORD0074,2025-09-24,CUST021,Backpack,Accessories,East,3,1879.0,5637.0,4403.04,1233.96,Net Banking,Others
+ORD0075,2025-07-14,CUST019,Water Bottle,Accessories,South,4,433.48,1733.92,1226.59,507.33,UPI,At Risk
+ORD0076,2025-09-27,CUST023,Monitor,Electronics,North,1,14976.93,14976.93,10859.73,4117.2,Cash,Champions
+ORD0077,2025-08-12,CUST029,Smartphone,Electronics,North,3,23535.21,70605.63,56997.97,13607.66,Credit Card,Others
+ORD0078,2025-06-04,CUST008,Pen Pack,Stationery,South,5,82.79,413.95,351.15,62.8,Net Banking,Loyal Customers
+ORD0079,2025-01-12,CUST042,Water Bottle,Accessories,East,4,422.78,1691.12,1287.25,403.87,UPI,At Risk
+ORD0080,2025-12-20,CUST028,Laptop,Electronics,South,3,57863.52,173590.56,119931.32,53659.24,Debit Card,Recent Customers
+ORD0081,2025-07-18,CUST007,Laptop,Electronics,South,2,58682.29,117364.58,94773.14,22591.44,Net Banking,Loyal Customers
+ORD0082,2025-01-16,CUST007,Laptop,Electronics,East,5,53098.39,265491.95,217930.44,47561.51,Net Banking,Loyal Customers
+ORD0083,2025-09-06,CUST054,Laptop,Electronics,West,4,56321.1,225284.4,144566.3,80718.1,UPI,Loyal Customers
+ORD0084,2025-10-23,CUST012,Headphones,Electronics,North,2,2357.21,4714.42,3801.82,912.6,Net Banking,Champions
+ORD0085,2025-02-27,CUST004,Headphones,Electronics,West,4,2314.47,9257.88,5751.95,3505.93,Cash,Champions
+ORD0086,2025-03-31,CUST004,Monitor,Electronics,East,5,13414.36,67071.8,55257.65,11814.15,Net Banking,Champions
+ORD0087,2025-10-27,CUST051,Monitor,Electronics,South,5,14609.52,73047.6,57528.56,15519.04,UPI,Recent Customers
+ORD0088,2025-07-17,CUST045,Desk,Furniture,East,2,11279.85,22559.7,16718.71,5840.99,Cash,Loyal Customers
+ORD0089,2025-01-20,CUST012,Laptop,Electronics,North,5,51965.87,259829.35,206904.47,52924.88,Credit Card,Champions
+ORD0090,2025-07-05,CUST004,Laptop,Electronics,North,4,59225.8,236903.2,181650.38,55252.82,Cash,Champions
+ORD0091,2025-05-31,CUST011,Laptop,Electronics,South,1,58380.48,58380.48,46138.02,12242.46,UPI,At Risk
+ORD0092,2025-07-18,CUST048,Backpack,Accessories,South,1,1938.25,1938.25,1415.03,523.22,Cash,Others
+ORD0093,2025-07-17,CUST019,Water Bottle,Accessories,South,3,424.45,1273.35,1078.59,194.76,Debit Card,At Risk
+ORD0094,2025-02-27,CUST009,Notebook,Stationery,South,4,122.87,491.48,415.67,75.81,Debit Card,Champions
+ORD0095,2025-12-22,CUST009,Pen Pack,Stationery,West,3,79.67,239.01,155.02,83.99,Credit Card,Champions
+ORD0096,2025-05-27,CUST039,Laptop,Electronics,West,2,54365.55,108731.1,83357.29,25373.81,Debit Card,Champions
+ORD0097,2025-08-08,CUST020,Smartphone,Electronics,West,3,21006.05,63018.15,47969.01,15049.14,UPI,Recent Customers
+ORD0098,2025-02-04,CUST035,Headphones,Electronics,South,3,2489.65,7468.95,5035.14,2433.81,Debit Card,Champions
+ORD0099,2025-08-14,CUST019,Notebook,Stationery,North,4,122.84,491.36,381.58,109.78,Cash,At Risk
+ORD0100,2025-07-12,CUST022,Office Chair,Furniture,West,3,7417.7,22253.1,17140.29,5112.81,Debit Card,Others
+ORD0101,2025-11-07,CUST031,Water Bottle,Accessories,East,4,477.82,1911.28,1607.49,303.79,Debit Card,Recent Customers
+ORD0102,2025-05-21,CUST030,Headphones,Electronics,North,4,2425.78,9703.12,7965.99,1737.13,UPI,At Risk
+ORD0103,2025-01-29,CUST017,Laptop,Electronics,East,1,58009.54,58009.54,36739.55,21269.99,Credit Card,Others
+ORD0104,2025-11-26,CUST001,Desk,Furniture,South,1,11642.68,11642.68,9293.73,2348.95,Net Banking,Recent Customers
+ORD0105,2025-03-29,CUST037,Backpack,Accessories,East,5,1763.21,8816.05,5790.97,3025.08,UPI,Others
+ORD0106,2025-06-14,CUST047,Notebook,Stationery,South,2,128.8,257.6,221.26,36.34,Credit Card,At Risk
+ORD0107,2025-12-04,CUST039,Backpack,Accessories,South,4,1859.16,7436.64,5302.93,2133.71,UPI,Champions
+ORD0108,2025-09-17,CUST010,Pen Pack,Stationery,South,2,80.32,160.64,105.91,54.73,Net Banking,Loyal Customers
+ORD0109,2025-10-20,CUST060,Monitor,Electronics,East,5,14125.37,70626.85,58011.25,12615.6,UPI,Recent Customers
+ORD0110,2025-11-01,CUST046,Notebook,Stationery,North,3,117.94,353.82,226.17,127.65,Debit Card,Loyal Customers
+ORD0111,2025-03-31,CUST055,Desk,Furniture,West,3,11329.29,33987.87,22548.31,11439.56,UPI,Others
+ORD0112,2025-12-30,CUST036,Pen Pack,Stationery,East,2,77.34,154.68,114.1,40.58,Debit Card,Champions
+ORD0113,2025-11-08,CUST039,Laptop,Electronics,East,1,52744.27,52744.27,43380.12,9364.15,Cash,Champions
+ORD0114,2025-09-22,CUST022,Desk,Furniture,East,4,12504.77,50019.08,31709.4,18309.68,Debit Card,Others
+ORD0115,2025-07-13,CUST047,Water Bottle,Accessories,East,2,474.8,949.6,698.73,250.87,Net Banking,At Risk
+ORD0116,2025-02-13,CUST052,Office Chair,Furniture,South,3,7991.46,23974.38,18242.34,5732.04,Credit Card,At Risk
+ORD0117,2025-01-09,CUST024,Notebook,Stationery,West,3,120.6,361.8,233.43,128.37,Net Banking,Others
+ORD0118,2025-04-26,CUST012,Pen Pack,Stationery,South,4,75.87,303.48,212.84,90.64,UPI,Champions
+ORD0119,2025-02-21,CUST036,Pen Pack,Stationery,East,5,79.34,396.7,275.23,121.47,UPI,Champions
+ORD0120,2025-09-18,CUST059,Desk,Furniture,West,2,12389.82,24779.64,19132.48,5647.16,Cash,Loyal Customers
